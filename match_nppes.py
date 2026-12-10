@@ -8,7 +8,7 @@ explainable (not black-box ML) formula, and write results to a
 `match_candidates` collection for human review.
 
 Usage:
-    export MONGODB_URI="mongodb+srv://andrewdubinsky1_db_user:8BHHkKRyQpG0n7XV@cluster0.j2smsls.mongodb.net"
+    export MONGODB_URI="mongodb+srv:***@<cluster>.mongodb.net"
     python3 match_nppes.py --db production --dry-run --limit 20
     python3 match_nppes.py --db production
 """
